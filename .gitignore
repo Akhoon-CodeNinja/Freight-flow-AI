@@ -1,0 +1,42 @@
+# Environment & Secrets (CRITICAL: Never commit API keys!)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+*.local
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated Exports / Temp
+*.xlsx
+*.pdf
+!sample_dcs/*.pdf
+!sample_dcs/*.png
+.env
+backend/.env
+node_modules/
+__pycache__/
+.venv/
